@@ -6,3 +6,7 @@ Everything is on printed out paper and using crude maps. Lots of potential there
 # Filter Bubble
 
 a tool to help pop the filter bubble by showing the bias/trustworthiness/truthiness of a particular news article.
+
+# Go to Schools and Minority Centers to Teach them about Voting. Help them Vote.
+
+Currently, voting is confusing if you are a minority or don't know about the issues at hand. Either setup educational venues and help if you need help voting.
